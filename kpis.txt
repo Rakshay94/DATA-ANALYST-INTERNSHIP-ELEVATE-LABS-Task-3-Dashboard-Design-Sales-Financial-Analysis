@@ -1,0 +1,4 @@
+Total Sales: $1,009,403.39
+Total Profit: $19,463.52
+Total Quantity: 8,237
+Average Discount: 15.65%
